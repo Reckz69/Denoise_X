@@ -47,6 +47,7 @@ backend.log
 .env
 .env.local
 .env.*.local
+.env.*
 
 # Python byte cache
 **/__pycache__/
